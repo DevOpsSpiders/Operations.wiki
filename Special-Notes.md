@@ -4,3 +4,12 @@
 
 ### ## 2. Websites & Domains --> <Your Domain> --> Hosting & DNS --> Dedicated IIS Application --> Set "Idle timeout (minutes)" value to 20 under "Performance Settings" section
 ![image](https://github.com/DevOpsSpiders/Operations/assets/45309669/85181278-d7fc-43b5-8611-ead07ff92304)
+
+## # Name of SPs that needs special attention
+In these stored procedures (SPs), we are using the 'GetCurrentDateTimeInTimeZone' function, which requires a username before its name. The username depends on the different database environments, i.e., local, dev, and prod.
+
+1. spUpdatePatientWaitingCount
+1. spUpdatePatientFlowActivity
+1. spJob_AutoEndActivities
+1. spGetFrontDeskDetails
+
