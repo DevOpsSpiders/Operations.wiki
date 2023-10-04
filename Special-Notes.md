@@ -13,3 +13,5 @@ In these stored procedures (SPs), we are using the 'GetCurrentDateTimeInTimeZone
 1. spJob_AutoEndActivities
 1. spGetFrontDeskDetails
 
+## List of Scheduled Jobs
+**spJob_AutoEndActivities**: This job is used to automatically end ongoing progress activities in the PatientFlowActivity table when their ideal time exceeds the threshold value.
